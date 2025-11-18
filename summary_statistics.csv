@@ -1,0 +1,7 @@
+,vader_compound,vader_compound,vader_compound,sentiment_category,platform
+,mean,std,median,<lambda>,count
+label,,,,,
+Neutral,-0.10114849094567405,0.588262103986505,0.0,"{'negative': 243, 'positive': 185, 'neutral': 69}",497
+Pro-Israel,-0.01139739583333333,0.5810412825056543,0.0,"{'negative': 243, 'positive': 241, 'neutral': 92}",576
+Pro-Palestine,0.19511352657004832,0.5903698193985573,0.4019,"{'positive': 814, 'negative': 431, 'neutral': 204}",1449
+irrelevant,0.09580941320293399,0.5034965050243859,0.0,"{'positive': 1008, 'neutral': 750, 'negative': 696}",2454
